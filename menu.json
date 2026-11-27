@@ -1,0 +1,942 @@
+{
+  "source": "Gula.menu",
+  "checked": "2026-11-27",
+  "items": [
+    {
+      "id": 0,
+      "section": "BEBIDAS",
+      "category": "Tradicionais",
+      "name": "Café Coado - 100ML",
+      "description": "Café do dia a dia",
+      "price": "R$ 9,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "BEBIDAS",
+      "category": "Tradicionais",
+      "name": "Café Coado - Café Gourmet",
+      "description": "Café Gourmet 100% Arábica Blend - Natural - Cereja Descascado Torra média",
+      "price": "R$ 11,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "BEBIDAS",
+      "category": "Tradicionais",
+      "name": "Café Coado - Café Especial Processo Natural",
+      "description": "Café Especial notas: Rapadura, Caramelo, chocolate e Mel. 100% Arábica eTorra média.",
+      "price": "R$ 13,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "BEBIDAS",
+      "category": "Tradicionais",
+      "name": "Café Espresso - 50ml",
+      "description": "Água com Gás.",
+      "price": "R$ 12,00",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "BEBIDAS",
+      "category": "Tradicionais",
+      "name": "Café Espresso Duplo 100ML",
+      "description": "Água com Gás.",
+      "price": "R$ 16,00",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "BEBIDAS",
+      "category": "Tradicionais",
+      "name": "Café com Leite",
+      "description": "Café coado e Leite vaporizado. Opções de Leite Zero Lactose.",
+      "price": "R$ 12,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "BEBIDAS",
+      "category": "Métodos",
+      "name": "Prensa Francesa 300ML",
+      "description": "Grão 100% Arábica Café Especial da região de Matas de Minas.",
+      "price": "R$ 28,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "BEBIDAS",
+      "category": "Métodos",
+      "name": "Prensa Francesa 500ML",
+      "description": "Grão 100% Arábica Café Especial da região de Matas de Minas.",
+      "price": "R$ 34,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "BEBIDAS",
+      "category": "Métodos",
+      "name": "Hario v60 500ML",
+      "description": "Grão 100% Arábica Café Especial da região de Matas de Minas.",
+      "price": "R$ 34,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "BEBIDAS",
+      "category": "Métodos",
+      "name": "Hario v60 300ML",
+      "description": "Grão 100% Arábica Café Especial da região de Matas de Minas.",
+      "price": "R$ 28,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "BEBIDAS",
+      "category": "Métodos",
+      "name": "Chemex",
+      "description": "400ML Grão 100% Arábica Café Especial da região de Matas de Minas.",
+      "price": "R$ 36,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "BEBIDAS",
+      "category": "Métodos",
+      "name": "Clever",
+      "description": "200ML Grão 100% Arábica Café Especial da região de Matas de Minas.",
+      "price": "R$ 28,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "BEBIDAS",
+      "category": "Bebidas Quentes",
+      "name": "Chá de Hibisco",
+      "description": "Chá quente",
+      "price": "R$ 6,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "BEBIDAS",
+      "category": "Bebidas Quentes",
+      "name": "MOCHA",
+      "description": "Leite,Café,Espuma do leite cremosa e Calda a sua escolha. Opção Leite Zero Lactose.",
+      "price": "R$ 15,90",
+      "pricePrefix": "A partir de"
+    },
+    {
+      "id": 0,
+      "section": "BEBIDAS",
+      "category": "Bebidas Quentes",
+      "name": "MOCHA ESPECIAL PAÇOCA",
+      "description": "Leite,Café,Espuma do leite cremosa e Calda a sua escolha e Paçoca Opção Leite Zero Lactose.",
+      "price": "R$ 16,90",
+      "pricePrefix": "A partir de"
+    },
+    {
+      "id": 0,
+      "section": "BEBIDAS",
+      "category": "Bebidas Quentes",
+      "name": "Cappuccino",
+      "description": "Cappuccino da casa , com Café, Chocolate, Leite e Canela. Opção com Chantilly",
+      "price": "R$ 20,90",
+      "pricePrefix": "A partir de"
+    },
+    {
+      "id": 0,
+      "section": "BEBIDAS",
+      "category": "Bebidas Quentes",
+      "name": "Cappuccino Americano -120ML",
+      "description": "Café espresso com leite vaporizado com Doce de leite ou Nutella na borda da xícara. Opção Zero Lactose",
+      "price": "R$ 23,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "BEBIDAS",
+      "category": "Bebidas Quentes",
+      "name": "Chocolate Quente",
+      "description": "Nosso delicioso chocolate quente Cremoso, na medida certa não muito doce! Opção com Chantilly",
+      "price": "R$ 28,90",
+      "pricePrefix": "A partir de"
+    },
+    {
+      "id": 0,
+      "section": "BEBIDAS",
+      "category": "Bebidas Quentes",
+      "name": "Cappuccino Mineirinho - 120ML",
+      "description": "Café espresso com leite vaporizado. Doce de Leite e Paçoca. Opção Zero Lactose.",
+      "price": "R$ 24,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "BEBIDAS",
+      "category": "Bebidas Geladas",
+      "name": "Chá Gelado",
+      "description": "Chá de Hibisco + água com Gás + Limão Gelado. 200ml",
+      "price": "R$ 12,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "BEBIDAS",
+      "category": "Bebidas Geladas",
+      "name": "Cereja Coffee",
+      "description": "Uma bebida refrescante, xarope de Cereja , gelo e uma dose de Café Afir.",
+      "price": "R$ 12,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "BEBIDAS",
+      "category": "Bebidas Geladas",
+      "name": "Soda Italiana",
+      "description": "Xarope, água com gás e gelo.",
+      "price": "R$ 15,90",
+      "pricePrefix": "A partir de"
+    },
+    {
+      "id": 0,
+      "section": "BEBIDAS",
+      "category": "Bebidas Geladas",
+      "name": "Orange Coffee",
+      "description": "Café espresso com laranja. Refrescante , leve e surpreendente.",
+      "price": "R$ 18,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "BEBIDAS",
+      "category": "Bebidas Geladas",
+      "name": "Suco de Açaí com Laranja",
+      "description": "250ml",
+      "price": "R$ 19,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "BEBIDAS",
+      "category": "Bebidas Geladas",
+      "name": "Hibisco Tropical",
+      "description": "Chá de Hibisco, gelo e xarope de maracujá. Uma bebida refrescante, tropical e leve.",
+      "price": "R$ 17,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "BEBIDAS",
+      "category": "Bebidas Geladas",
+      "name": "Nutella Gelada",
+      "description": "Café espresso, Leite vaporizado cremoso, Nutella e Gelo.",
+      "price": "R$ 25,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "BEBIDAS",
+      "category": "Bebidas Geladas",
+      "name": "Caramelo Gelado",
+      "description": "Café espresso, Leite vaporizado cremoso, com caramelo e uma camada de doce de leite na borda",
+      "price": "R$ 24,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "BEBIDAS",
+      "category": "Bebidas Geladas",
+      "name": "Flappe de Oreo",
+      "description": "Sorvete Creme, Chantilly,Biscoito Oreo e café. Bebida Gelada.",
+      "price": "R$ 26,90",
+      "pricePrefix": "A partir de"
+    },
+    {
+      "id": 0,
+      "section": "BEBIDAS",
+      "category": "Bebidas Geladas",
+      "name": "Flappe de Chocolate",
+      "description": "Chantilly, sorvete de chocolate,calda de chocolate e café.Servido frio bem cremoso. Opção sem Café",
+      "price": "R$ 30,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "BEBIDAS",
+      "category": "Bebidas Geladas",
+      "name": "Flappe de Caramelo",
+      "description": "Chantilly, sorvete de creme,calda de caramelo e café.Servido frio bem cremoso. Opção sem Café",
+      "price": "R$ 30,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "BEBIDAS",
+      "category": "Bebidas Geladas",
+      "name": "Delicia de Morango",
+      "description": "Sorvete de morango , Leite ,suco de morango e Chantilly.",
+      "price": "R$ 29,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "BEBIDAS",
+      "category": "Bebidas Geladas",
+      "name": "Café com Nutella",
+      "description": "Café, sorvete, chantilly, Nutella e borda de Nutella com castanhas de caju.",
+      "price": "R$ 31,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "BEBIDAS",
+      "category": "Bebidas Geladas",
+      "name": "Mimosa",
+      "description": "Suco de Laranja com Espumante",
+      "price": "R$ 32,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "BEBIDAS",
+      "category": "Bebidas Geladas",
+      "name": "Affogato",
+      "description": "2 bolas de sorvete mergulhado no café.",
+      "price": "R$ 23,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "BEBIDAS",
+      "category": "Água e Sucos",
+      "name": "ÁGUA SEM GÁS PASSA QUATRO",
+      "description": "310ML",
+      "price": "R$ 4,20",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "BEBIDAS",
+      "category": "Água e Sucos",
+      "name": "ÁGUA SEM GÁS SÃO LOURENÇO",
+      "description": "500ml",
+      "price": "R$ 5,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "BEBIDAS",
+      "category": "Água e Sucos",
+      "name": "ÁGUA COM GÁS AQUISSIMA 510ML",
+      "description": "500ml",
+      "price": "R$ 6,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "BEBIDAS",
+      "category": "Água e Sucos",
+      "name": "ÁGUA COM GÁS SÃO LOURENÇO 510ML",
+      "description": "500ml",
+      "price": "R$ 6,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "BEBIDAS",
+      "category": "Água e Sucos",
+      "name": "Shot de Limão",
+      "description": "",
+      "price": "R$ 2,55",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "BEBIDAS",
+      "category": "Água e Sucos",
+      "name": "COCA COLA ZERO",
+      "description": "LATA 350ML",
+      "price": "R$ 7,50",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "BEBIDAS",
+      "category": "Água e Sucos",
+      "name": "COCA COLA",
+      "description": "LATA 350ML",
+      "price": "R$ 7,50",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "BEBIDAS",
+      "category": "Água e Sucos",
+      "name": "GUARANÁ ANTÁRCTICA 350ml",
+      "description": "LATA 350ML",
+      "price": "R$ 7,00",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "BEBIDAS",
+      "category": "Água e Sucos",
+      "name": "GUARANÁ ANTÁRCTICA ZERO",
+      "description": "LATA 350ML",
+      "price": "R$ 7,00",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "BEBIDAS",
+      "category": "Água e Sucos",
+      "name": "SUCO NATURAL LARANJA",
+      "description": "300ML",
+      "price": "R$ 15,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "BEBIDAS",
+      "category": "Água e Sucos",
+      "name": "SUCO NATURAL DE LARANJA COM MORANGO",
+      "description": "300ML",
+      "price": "R$ 16,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "BEBIDAS",
+      "category": "Água e Sucos",
+      "name": "SUCO NATURAL LARANJA COM CENOURA",
+      "description": "300ML",
+      "price": "R$ 16,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "BEBIDAS",
+      "category": "Água e Sucos",
+      "name": "SUCO NATURAL LARANJA COM COUVE",
+      "description": "300ML",
+      "price": "R$ 15,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "BEBIDAS",
+      "category": "Água e Sucos",
+      "name": "GATORADE",
+      "description": "",
+      "price": "R$ 10,00",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "BEBIDAS",
+      "category": "Água e Sucos",
+      "name": "Toddynho",
+      "description": "200ml",
+      "price": "R$ 4,00",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "BEBIDAS",
+      "category": "Cervejas1 item",
+      "name": "HEINEKEN",
+      "description": "LONG NECK 330ML",
+      "price": "R$ 12,00",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "COMIDAS",
+      "category": "Salgados",
+      "name": "Pão de Queijo Recheado Com Creme de Queijo Minas.",
+      "description": "",
+      "price": "R$ 13,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "COMIDAS",
+      "category": "Salgados",
+      "name": "Pão de Queijo Recheado com Doce de Leite",
+      "description": "",
+      "price": "R$ 14,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "COMIDAS",
+      "category": "Salgados",
+      "name": "Pão de Queijo Recheado com Nutella",
+      "description": "",
+      "price": "R$ 17,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "COMIDAS",
+      "category": "Salgados",
+      "name": "Pão de queijo coquetel - 5 unidades",
+      "description": "",
+      "price": "R$ 12,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "COMIDAS",
+      "category": "Salgados",
+      "name": "Afir em Dois Sabores",
+      "description": "5 mini pães de queijo Escolha 2 Acompanhamentos",
+      "price": "R$ 20,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "COMIDAS",
+      "category": "Salgados",
+      "name": "Pão de Queijo Recheado com Linguiça Mineira",
+      "description": "Linguiça artesanal feita no interior com creme de Queijo Canastra.",
+      "price": "R$ 24,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "COMIDAS",
+      "category": "Salgados",
+      "name": "Pão de Queijo Recheado com Tomates Confitados",
+      "description": "Com tomatinhos Confitados feito na casa e creme de Queijo Canastra.",
+      "price": "R$ 22,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "COMIDAS",
+      "category": "Salgados",
+      "name": "Misto Quente",
+      "description": "Pão da sua escolha, presunto , mussarela e creme de queijo canastra. Opção Zero Lactose",
+      "price": "R$ 18,90",
+      "pricePrefix": "A partir de"
+    },
+    {
+      "id": 0,
+      "section": "COMIDAS",
+      "category": "Salgados",
+      "name": "Ovos Mexidos",
+      "description": "com orégano",
+      "price": "R$ 10,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "COMIDAS",
+      "category": "Salgados",
+      "name": "Pão de Queijo com Ovos Mexidos e Bacon",
+      "description": "Ovos cremosos com orégano, Bacon e Pão de Queijo.",
+      "price": "R$ 28,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "COMIDAS",
+      "category": "Salgados",
+      "name": "Pão de Queijo com Ovos Mexidos",
+      "description": "Nosso combo queridinho.",
+      "price": "R$ 22,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "COMIDAS",
+      "category": "Salgados",
+      "name": "Sanduíche Natural",
+      "description": "Pão da sua escolha, Frango, Creme de queijo,Cenoura e Alface.",
+      "price": "R$ 27,90",
+      "pricePrefix": "A partir de"
+    },
+    {
+      "id": 0,
+      "section": "COMIDAS",
+      "category": "Salgados",
+      "name": "Torrada Pão de Petrópolis com Ovos Mexidos",
+      "description": "Pão de Fermentação Natural.",
+      "price": "R$ 23,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "COMIDAS",
+      "category": "Salgados",
+      "name": "Torrada Pão de Petrópolis com Queijo Minas Padrão",
+      "description": "Pão de Fermentação Natural Opção com Mel.",
+      "price": "R$ 21,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "COMIDAS",
+      "category": "Salgados",
+      "name": "Bacon",
+      "description": "Adicional de Bacon.",
+      "price": "R$ 9,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "COMIDAS",
+      "category": "Salgados",
+      "name": "Omelete Recheado com Frango",
+      "description": "Nosso delicioso omelete bem recheado com Queijo e Frango .",
+      "price": "R$ 34,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "COMIDAS",
+      "category": "Salgados",
+      "name": "Omelete Caprese - Queijo,Tomate e Manjericão",
+      "description": "Nosso delicioso omelete bem recheado com tomates confitados feitos na casa e bastante queijo.",
+      "price": "R$ 32,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "COMIDAS",
+      "category": "Salgados",
+      "name": "Empada de Frango com Bacon",
+      "description": "Nossa empada com massa fina recheada com essa combinação perfeita, Frango com Bacon.",
+      "price": "R$ 15,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "COMIDAS",
+      "category": "Salgados",
+      "name": "Tortinha de Frango com Requeijão",
+      "description": "Tortinha de massa leve com frango e requeijão cremoso.",
+      "price": "R$ 20,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "COMIDAS",
+      "category": "Salgados",
+      "name": "Focaccia Caprese",
+      "description": "Focaccia recheada com tomates confitados e queijo minas.",
+      "price": "R$ 24,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "COMIDAS",
+      "category": "Salgados",
+      "name": "Quiche",
+      "description": "Quiche Sem Glúten, massa de abóbora. Escolha o sabor",
+      "price": "R$ 25,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "COMIDAS",
+      "category": "Salgados",
+      "name": "Croissant Recheado",
+      "description": "Escolha o sabor",
+      "price": "R$ 24,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "COMIDAS",
+      "category": "Bolos e Sobremesas",
+      "name": "Broa",
+      "description": "",
+      "price": "R$ 10,90",
+      "pricePrefix": "A partir de"
+    },
+    {
+      "id": 0,
+      "section": "COMIDAS",
+      "category": "Bolos e Sobremesas",
+      "name": "Salada de Frutas",
+      "description": "Mamão, Banana, Uva e Manga. Com Iorgute Natural e Granola.",
+      "price": "R$ 19,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "COMIDAS",
+      "category": "Bolos e Sobremesas",
+      "name": "Bola de Sorvete",
+      "description": "2 bolas de sorvete Escolha calda de Caramelo , Morango ou Chocolate. Coloque na observação",
+      "price": "R$ 6,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "COMIDAS",
+      "category": "Bolos e Sobremesas",
+      "name": "Brownie",
+      "description": "Nosso Brownie vem quentinho , receita da casa bem chocolatudo. Escolha entre tradicional ou com sorvete.",
+      "price": "R$ 24,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "COMIDAS",
+      "category": "Bolos e Sobremesas",
+      "name": "Delícia de Brownie",
+      "description": "Sorvete de Baunilha, uma camada de brigadeiro da casa e pedaços do nosso brownie.",
+      "price": "R$ 27,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "COMIDAS",
+      "category": "Bolos e Sobremesas",
+      "name": "Bolo de Milho",
+      "description": "Com Calda de Doce de Leite Cremosa.",
+      "price": "R$ 16,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "COMIDAS",
+      "category": "Bolos e Sobremesas",
+      "name": "Bolo de Cenoura",
+      "description": "Com calda de chocolate.",
+      "price": "R$ 16,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "COMIDAS",
+      "category": "Bolos e Sobremesas",
+      "name": "Bolo de Abacaxi com Coco.",
+      "description": "Com Calda Cremosa de Coco",
+      "price": "R$ 16,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "COMIDAS",
+      "category": "Bolos e Sobremesas",
+      "name": "Bolo de chocolate",
+      "description": "Com calda de chocolate ao leite",
+      "price": "R$ 15,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "COMIDAS",
+      "category": "Açaí1 item",
+      "name": "Açaí Afir Escolha o tamanho e os opcionais:",
+      "description": "",
+      "price": "R$ 35,90",
+      "pricePrefix": "A partir de"
+    },
+    {
+      "id": 0,
+      "section": "PICOLÉS",
+      "category": "Açaí1 item",
+      "name": "Paletito Retire no freezer",
+      "description": "",
+      "price": "R$ 9,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "PICOLÉS",
+      "category": "Açaí1 item",
+      "name": "Paletito ZERO Açúcar Retire no freezer",
+      "description": "",
+      "price": "R$ 12,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "PICOLÉS",
+      "category": "Açaí1 item",
+      "name": "Snack Retire no freezer",
+      "description": "",
+      "price": "R$ 9,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "PICOLÉS",
+      "category": "Açaí1 item",
+      "name": "Picolé Pistache Retire no freezer",
+      "description": "",
+      "price": "R$ 13,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "PICOLÉS",
+      "category": "Açaí1 item",
+      "name": "Sundae Chocolate Retire no freezer",
+      "description": "",
+      "price": "R$ 8,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "PICOLÉS",
+      "category": "Açaí1 item",
+      "name": "Sundae Morango Retire no freezer",
+      "description": "",
+      "price": "R$ 8,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "PICOLÉS",
+      "category": "Açaí1 item",
+      "name": "Picolé Space Monsters Retire no freezer",
+      "description": "",
+      "price": "R$ 8,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "PICOLÉS",
+      "category": "Açaí1 item",
+      "name": "Picolé Smufrs Retire no freezer",
+      "description": "",
+      "price": "R$ 8,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "PICOLÉS",
+      "category": "Açaí1 item",
+      "name": "Choco Dubai Retire no freezer",
+      "description": "",
+      "price": "R$ 14,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "PICOLÉS",
+      "category": "Açaí1 item",
+      "name": "Drácula Retire no freezer",
+      "description": "",
+      "price": "R$ 11,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "ADICIONAIS",
+      "category": "Açaí1 item",
+      "name": "Ovo Fritos",
+      "description": "Coloque na observação o ponto.",
+      "price": "R$ 3,00",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "ADICIONAIS",
+      "category": "Açaí1 item",
+      "name": "Creme de Queijo Canastra",
+      "description": "Adicionar Creme de Queijo Canastra",
+      "price": "R$ 3,50",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "ADICIONAIS",
+      "category": "Açaí1 item",
+      "name": "Tomate Confitado",
+      "description": "40g",
+      "price": "R$ 5,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "ADICIONAIS",
+      "category": "Açaí1 item",
+      "name": "Calda de Doce de Leite Cremosa 40g",
+      "description": "",
+      "price": "R$ 5,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "ADICIONAIS",
+      "category": "Açaí1 item",
+      "name": "Calda de Chocolate",
+      "description": "40g",
+      "price": "R$ 5,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "ADICIONAIS",
+      "category": "Açaí1 item",
+      "name": "Calda de Goiabada",
+      "description": "40g",
+      "price": "R$ 3,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "ADICIONAIS",
+      "category": "Açaí1 item",
+      "name": "chantilly",
+      "description": "",
+      "price": "R$ 3,00",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "ADICIONAIS",
+      "category": "Açaí1 item",
+      "name": "Xícara de Leite",
+      "description": "",
+      "price": "R$ 3,00",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "Vinhos e Espumantes",
+      "category": "Açaí1 item",
+      "name": "TAÇA VINHO CARMÉNÈNE 180ML",
+      "description": "Vinho tinto Chileno com notas de frutas vermelhas com um toque de especiarias. Equilibrado.",
+      "price": "R$ 32,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "Vinhos e Espumantes",
+      "category": "Açaí1 item",
+      "name": "TAÇA VINHO CARMÉNÉRE SUAVE 180ML",
+      "description": "Vinho chileno versão mais adocicada , com aroma de frutas. Textura suave com final doce. Leve e fácil de beber",
+      "price": "R$ 32,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "Vinhos e Espumantes",
+      "category": "Açaí1 item",
+      "name": "TAÇA VINHO SAUVGNON BLANC 180ML",
+      "description": "Vinho refrescante,branco leve , fresco e aromático com notas cítricas. Perfeito para dias quentes.",
+      "price": "R$ 32,90",
+      "pricePrefix": ""
+    },
+    {
+      "id": 0,
+      "section": "Vinhos e Espumantes",
+      "category": "Açaí1 item",
+      "name": "TAÇA VINHO CHARDONNAY",
+      "description": "Vinho branco leve , seco e aromático com notas cítricas.",
+      "price": "R$ 32,90",
+      "pricePrefix": ""
+    }
+  ]
+}
